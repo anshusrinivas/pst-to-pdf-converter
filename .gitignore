@@ -1,0 +1,15 @@
+personal.pst
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+output_emails/
+.venv/
+__pycache__/
+*.pyc
+debug_attt.log
+diag_output.txt
+diag_output.log
+debug_att.txt

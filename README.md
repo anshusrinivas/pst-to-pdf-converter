@@ -255,7 +255,7 @@ For commercial use or other licensing arrangements, please contact the author.
 
 ## Author
 
-Anshu Srinivas, Student at Global academy of Technology
+Anshu Srinivas, Student at Global academy of Technology 
 
 ## Contributing
 
